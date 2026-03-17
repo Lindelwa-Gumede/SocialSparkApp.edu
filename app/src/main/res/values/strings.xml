@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SocialSparkApp</string>
+    <string name="enter_time_of_day_morning_afternoon_dinner">Enter time of day (Morning, Afternoon, Dinner...)</string>
+    <string name="social_spark">Social Spark</string>
+    <string name="get_social_spark">Get Social Spark</string>
+    <string name="reset">Reset</string>
+</resources>
